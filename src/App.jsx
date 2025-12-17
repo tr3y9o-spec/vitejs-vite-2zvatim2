@@ -946,6 +946,8 @@ const InventoryApp = () => {
                 <BarChart2 size={18} /> 全履歴・分析
               </button>
             </div>
+            <div className="hidden md:block">
+  {/* CSVインポートのコンポーネント */}
             <label
               className="btn-action btn-blue"
               style={{ background: '#5856d6', color: 'white' }}
@@ -958,6 +960,7 @@ const InventoryApp = () => {
                 onChange={handleFileUpload}
               />
             </label>
+</div>
           </div>
         </div>
         <input
